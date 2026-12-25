@@ -1,7 +1,4 @@
-<h1 align="center">Mustafa Nabil Abdelraheem</h1>
-
-<p align="center"><b>AI and Machine Learning Engineer</b><br>
-Multi-agent systems, deep learning, computer vision, security analytics, optimisation and numerical simulation</p>
+<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. 64 projects: 58 individual, 6 in teams."></a>
 
 <p align="center">
 <a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -202,6 +199,8 @@ Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth
 </details>
 
 ## Expertise
+
+![64 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 7, language and retrieval 6, simulation and systems 6, AI agents 5, security 3, reinforcement learning 3](assets/disciplines.webp)
 
 | Area | Methods and tools |
 |---|---|
