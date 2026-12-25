@@ -19,14 +19,14 @@ I design and deliver AI systems from research to production. Each project here i
 
 ## Selected work
 
-Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth, verification, measured results and public availability. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
+Fourteen projects chosen from 64 (58 individual, 6 in teams) for engineering depth, verification, measured results and public availability. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mustafa-elsherif.github.io/splicairn/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/splicairn.webp" alt="Splicairn: the workspace with the next action, project memory and review queue"></a><br>
+<a href="https://mustafa-elsherif.github.io/splicairn/demo/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/splicairn.webp" alt="Splicairn: the workspace with the next action, project memory and review queue"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/splicairn">Splicairn</a></b>: Persistent project memory for AI coding agents<br>
-<sub><b>67.6%</b> fewer context tokens than standard retrieval, with every mandatory rule retained (42 of 42).<br>Python, SQLite, dense and lexical retrieval, MCP, tree-sitter</sub>
+<sub><b>67.6%</b> fewer context tokens than standard retrieval, with every mandatory rule retained (42 of 42).<br>Python (pip install splicairn), SQLite, dense and lexical retrieval, MCP, tree-sitter</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://aegis-x-juk8.onrender.com"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/aegis-x.webp" alt="AEGIS X: analysis of a tanker fire, with hazard rings, affected residents and road closures"></a><br>
@@ -36,38 +36,50 @@ Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://chronoseed-app.onrender.com/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/chronoseed.webp" alt="ChronoSeed: facts with the dates in which they held, and the ones they replaced"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/chronoseed">ChronoSeed</a></b>: Portable, time-aware memory for AI<br>
+<sub><b>13 / 14</b> reworded questions found the right memory among the first three.<br>Python, SQLite, ONNX Runtime, natural language inference, MCP, WebCrypto, PWA</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/volition/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/volition.webp" alt="Volition: recorded neural activity resolving into a predicted choice"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/volition">Volition</a></b>: Decoding choice from neural activity<br>
 <sub><b>0.78</b> ROC AUC on held-out trials from ten animals (95% interval 0.75 to 0.81).<br>PyTorch, set transformers, ONNX Runtime Web, FastAPI</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/thaghra-cve/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/thaghra.webp" alt="Thaghra: the ranking page and its headline results"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/thaghra-cve">Thaghra</a></b>: Predicting which software vulnerabilities will be exploited<br>
 <sub><b>15.8%</b> of vulnerabilities exploited in 2024 fell in its top 1%, against 4.9% for severity scores.<br>scikit-learn, probability calibration, NVD, CISA KEV, MCP</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/skywarden/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/skywarden.webp" alt="SkyWarden: a drone located in flight, with the assessment beside it"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/skywarden">SkyWarden</a></b>: Drone detection on the device<br>
 <sub><b>0.932</b> mAP@50 on 203 held-out images.<br>YOLOv8, PyTorch, ONNX Runtime Web, FastAPI</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/sayl-floods/?lang=en"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/sayl.webp" alt="Sayl: a simulated flood spreading across an alluvial fan"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/sayl-floods">Sayl</a></b>: Flash-flood simulation in the browser<br>
 <sub><b>4</b> satellite-observed floods used for validation, none for fitting.<br>Finite-volume methods, hydrology, Sentinel-2, elevation models, TypeScript</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/marsa-suez/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/marsa.webp" alt="Marsa: anchored vessels before and during the 2021 canal closure"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/marsa-suez">Marsa</a></b>: Vessel detection from satellite imagery<br>
 <sub><b>103 / 103</b> vessels detected in randomly drawn validation windows, with 3 false detections.<br>Remote sensing, neural-network ensembles, ONNX, Python</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/rass-gpu/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/rass.webp" alt="Rass: headline results of the cluster simulation"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/rass-gpu">Rass</a></b>: Scheduling shared GPUs on a production cluster<br>
 <sub><b>5.3%</b> of GPUs idle under the best policy, against 7.6% for best fit.<br>C, Python, cluster scheduling, discrete simulation</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://strataforge-demo.onrender.com"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/strataforge.webp" alt="StrataForge: the candidate explorer, with carbon against strength and the best trade-offs"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/strataforge">StrataForge</a></b>: Discovery of lower-carbon concrete<br>
+<sub><b>3.99 MPa</b> mean error on 192 tests of recipes never seen, against 7.74 for a linear model.<br>scikit-learn, multi-objective search, uncertainty estimation, FastAPI, Docker</sub>
 </td>
 </tr>
 <tr>
@@ -107,7 +119,6 @@ Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth
 
 | Project | Purpose | Result |
 |---|---|---|
-| [StrataForge](https://github.com/Mustafa-elsherif/strataforge) ([live](https://strataforge-demo.onrender.com)) | Lower-carbon concrete design | Predicts strength with a mean error of 3.99 MPa on unseen recipes, then searches thousands of mixtures for the best balance of cost, carbon and strength. |
 | [Axiomyn](https://github.com/Mustafa-elsherif/axiomyn) ([live](https://axiomyn-demo.onrender.com)) | Verified decision support for industry | A model proposes and formally verified safety rules review. All 128 rule combinations are checked, and an SMT solver proves the invariants. |
 | [Nidarae](https://github.com/Mustafa-elsherif/nidarae) ([live](https://mustafa-elsherif.github.io/nidarae/)) | Multilingual maternal health retrieval | Cited answers in English, Kiswahili and Arabic. The intended topic ranked first for 140 of 156 new questions, against 98 for keyword search. |
 | [Isnad](https://github.com/Mustafa-elsherif/isnad) ([live](https://mustafa-elsherif.github.io/isnad/)) | Cited retrieval over historical Arabic texts | Verbatim passages from 904,000 words, cited by volume and page. The first passage answers 52% of unseen questions, against 36% for a general ranker. |
@@ -120,13 +131,12 @@ Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth
 ## Additional projects
 
 <details open>
-<summary><b>AI agents</b> (3)</summary>
+<summary><b>AI agents</b> (2)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
 | [TraceHarbor](https://github.com/Mustafa-elsherif/TraceHarbor) ([live](https://mustafa-elsherif.github.io/TraceHarbor/)) | Read-only incident review for AI assistants | Bounded access to logs through an MCP server |
 | [Misr MCP](https://github.com/Mustafa-elsherif/misr-mcp) ([live](https://mustafa-elsherif.github.io/misr-mcp/)) | Rooftop solar estimates as tools for AI agents | Five tools validated step by step against pvlib |
-| [ChronoSeed](https://github.com/Mustafa-elsherif/chronoseed) | Time-aware memory for AI assistants | Portable, in a single encrypted file |
 
 </details>
 
