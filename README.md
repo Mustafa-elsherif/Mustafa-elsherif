@@ -10,6 +10,7 @@
 I design and deliver AI systems from research to production: language-model agents and MCP servers, retrieval, deep learning, computer vision, data science, big data pipelines and cloud deployment. Every project here is published with its source code and a full evaluation, and most can be opened in the browser.
 
 - Single-author preprint on neural choice decoding, [Zenodo, 2026](https://doi.org/10.5281/zenodo.24616025)
+- Co-author of an accepted paper on the robustness of learned network routing to poisoned telemetry, 2026
 - Winner in Cairo, NASA Space Apps Challenge 2026, with the Field Shift team
 - Final round, AI Summit Hackathon 2026, Agentic AI track
 - Data Science and AI Intern, Egyptian Arab Land Bank, 2025
@@ -143,7 +144,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 ## Research
 
 - **A region-tagged set transformer for shared choice decoding across the Brain-Wide Map, and the limits of region-level transfer.** Single author, preprint, 2026. [Paper](https://doi.org/10.5281/zenodo.24616025), [code](https://github.com/Mustafa-elsherif/volition), [demonstration](https://mustafa-elsherif.github.io/volition/)
-- **Robustness of deep reinforcement learning routing to telemetry poisoning in SDN.** Co-author, submitted, 2026. [Repository](https://github.com/BakhoMounir/RL_SEC)
+- **Robustness of deep reinforcement learning routing to telemetry poisoning in SDN.** Co-author, accepted, 2026. [Repository](https://github.com/BakhoMounir/RL_SEC)
 - **Field Shift: crop rotation decision support.** Team project, NASA Space Apps winner in Cairo, 2026. [Repository](https://github.com/omardiab9951/Field-Shift-Adapting-Farms-with-NASA-Data-2026)
 - **Anti-money-laundering analytics cluster.** Team project, 2026. [Repository](https://github.com/Mohamed-sa3d200/Anti-Money-Laundering-Analytics-and-Detection-Cluster)
 
