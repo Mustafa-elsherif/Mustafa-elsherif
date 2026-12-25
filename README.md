@@ -1,126 +1,220 @@
 <h1 align="center">Mustafa Nabil Abdelraheem</h1>
 
-<p align="center">
-<b>AI &amp; Machine Learning Engineer and Researcher</b><br>
-LLM agents and RAG, deep learning, computer vision, NLP, forecasting and data science.<br>
-Every project below runs live, and every number is measured on data the model never saw.
-</p>
+<p align="center"><b>AI and Machine Learning Engineer</b><br>
+Multi-agent systems, deep learning, computer vision, security analytics, optimisation and numerical simulation</p>
 
 <p align="center">
-<a href="https://mustafa-elsherif.github.io"><img src="https://img.shields.io/badge/Portfolio-0E4F3C?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a"><img src="https://img.shields.io/badge/LinkedIn-0E4F3C?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:mustafaelsherif99@gmail.com"><img src="https://img.shields.io/badge/Email-0E4F3C?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://doi.org/10.5281/zenodo.24616025"><img src="https://img.shields.io/badge/Preprint-10.5281%2Fzenodo.24616025-0E4F3C?style=flat-square" alt="Preprint DOI"></a>
+<a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">LinkedIn</a> &nbsp;|&nbsp;
+<a href="mailto:mustafaelsherif99@gmail.com">Email</a> &nbsp;|&nbsp;
+<a href="https://doi.org/10.5281/zenodo.24616025">Preprint</a>
 </p>
 
----
+I design and deliver AI systems from research to production. Each project here is published with its source code, measured results and stated limitations.
 
-I build AI systems end to end: the data work, the model, an API, and an interface people can actually open. I care most about the step that decides whether a result is real, which is choosing a fair baseline and testing on a split that does not leak.
+- Single-author preprint on neural choice decoding, [Zenodo, 2026](https://doi.org/10.5281/zenodo.24616025)
+- Winner in Cairo, NASA Space Apps Challenge 2026, with the Field Shift team
+- Final round, AI Summit Hackathon 2026, Agentic AI track
+- Data Science and AI Intern, Egyptian Arab Land Bank, 2025
+- B.Tech in Data Science and AI, ElSewedy University of Technology, Cairo, expected 2028
 
-- Third-year Data Science & AI student at **ElSewedy University of Technology**, Cairo (B.Tech awarded by Amity University, expected 2028)
-- Single author of a preprint on **neural choice decoding** across ten mice ([DOI](https://doi.org/10.5281/zenodo.24616025))
-- Co-author of a paper under submission on **telemetry poisoning against reinforcement learning routing**
-- Data Science & AI intern at **Egyptian Arab Land Bank** (2025): credit scoring and risk models
-- **Winner, NASA Space Apps Challenge 2026** in Cairo with the Field Shift team
-- **AEGIS X** team, AI Summit Hackathon 2026, Agentic AI track, final round in December
+**Available for contract projects, research internships and graduate programmes.**
 
-Open to freelance projects, research internships and graduate programs.
+## Selected work
 
----
+Twelve projects chosen from 64 (58 individual, 6 in teams) for engineering depth, verification, measured results and public availability. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
-## Featured work
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/splicairn/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/splicairn.webp" alt="Splicairn: the workspace with the next action, project memory and review queue"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/splicairn">Splicairn</a></b>: Persistent project memory for AI coding agents<br>
+<sub><b>67.6%</b> fewer context tokens than standard retrieval, with every mandatory rule retained (42 of 42).<br>Python, SQLite, dense and lexical retrieval, MCP, tree-sitter</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://aegis-x-juk8.onrender.com"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/aegis-x.webp" alt="AEGIS X: analysis of a tanker fire, with hazard rings, affected residents and road closures"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/aegis-x">AEGIS X</a></b>: Multi-agent decision support for emergency response<br>
+<sub><b>0</b> unsupported claims in five real reference incidents.<br>LangGraph, Gemini, YOLO11, OR-Tools, FastAPI, React, Docker</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/volition/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/volition.webp" alt="Volition: recorded neural activity resolving into a predicted choice"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/volition">Volition</a></b>: Decoding choice from neural activity<br>
+<sub><b>0.78</b> ROC AUC on held-out trials from ten animals (95% interval 0.75 to 0.81).<br>PyTorch, set transformers, ONNX Runtime Web, FastAPI</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/thaghra-cve/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/thaghra.webp" alt="Thaghra: the ranking page and its headline results"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/thaghra-cve">Thaghra</a></b>: Predicting which software vulnerabilities will be exploited<br>
+<sub><b>15.8%</b> of vulnerabilities exploited in 2024 fell in its top 1%, against 4.9% for severity scores.<br>scikit-learn, probability calibration, NVD, CISA KEV, MCP</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/skywarden/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/skywarden.webp" alt="SkyWarden: a drone located in flight, with the assessment beside it"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/skywarden">SkyWarden</a></b>: Drone detection on the device<br>
+<sub><b>0.932</b> mAP@50 on 203 held-out images.<br>YOLOv8, PyTorch, ONNX Runtime Web, FastAPI</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/sayl-floods/?lang=en"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/sayl.webp" alt="Sayl: a simulated flood spreading across an alluvial fan"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/sayl-floods">Sayl</a></b>: Flash-flood simulation in the browser<br>
+<sub><b>4</b> satellite-observed floods used for validation, none for fitting.<br>Finite-volume methods, hydrology, Sentinel-2, elevation models, TypeScript</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/marsa-suez/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/marsa.webp" alt="Marsa: anchored vessels before and during the 2021 canal closure"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/marsa-suez">Marsa</a></b>: Vessel detection from satellite imagery<br>
+<sub><b>103 / 103</b> vessels detected in randomly drawn validation windows, with 3 false detections.<br>Remote sensing, neural-network ensembles, ONNX, Python</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/rass-gpu/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/rass.webp" alt="Rass: headline results of the cluster simulation"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/rass-gpu">Rass</a></b>: Scheduling shared GPUs on a production cluster<br>
+<sub><b>5.3%</b> of GPUs idle under the best policy, against 7.6% for best fit.<br>C, Python, cluster scheduling, discrete simulation</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/siga-zero/?lang=en"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/siga.webp" alt="Siga: a game in progress against the learned player"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/siga-zero">Siga</a></b>: Self-play reinforcement learning with exactly solved endgames<br>
+<sub><b>98.7%</b> accuracy on difficult endgames with search, and 91% without it (chance: 49%).<br>C++, PyTorch, Monte Carlo tree search, WebAssembly</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/masar-cairo/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/masar.webp" alt="Masar: the opening page of the transport study"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/masar-cairo">Masar</a></b>: Public transport optimisation at city scale<br>
+<sub><b>57.7 to 49.5 min</b> average door-to-door trip.<br>Network optimisation, GTFS, OpenStreetMap, C, Python</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/nileplan-egypt/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/nileplan.webp" alt="NilePlan: vegetation across the Nile Delta through one season"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/nileplan-egypt">NilePlan</a></b>: Crop area and water use measured from space<br>
+<sub><b>1.42 million</b> feddans estimated for 2026 (range 1.31 to 1.54), about twice the licensed area.<br>Sentinel-2, remote sensing, statistical estimation, linear programming</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/sutna/?lang=en"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/sutna.webp" alt="Sutna: the home feed, with stories, posts and campus events"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/sutna">Sutna</a></b>: A moderated social platform for a university<br>
+<sub><b>128 / 172</b> abusive sentences blocked in an unseen test set.<br>TypeScript, React, PostgreSQL with row-level security, Capacitor</sub>
+</td>
+</tr>
+</table>
 
-### [AEGIS X](https://github.com/Mustafa-elsherif/aegis-x) · [live demo](https://aegis-x-juk8.onrender.com)
-Eleven agents turn the first raw reports of a fire, explosion or chemical release into a checked Incident Action Plan. The language model reads reports and writes messages; every distance, head count and travel time comes from a deterministic tool and is logged with its source. Three independent gates stop the run before an unsupported claim reaches a decision maker. Hazard zones come from physics models, casualties are routed by min-cost flow on the real road network, and alerts go out in five languages plus an Egyptian Arabic SMS.
+## Research
 
-On five real reference incidents: 5/5 classified correctly, 0 unsupported claims reached a plan, 56/56 physics tests pass, 1.1 s average run time.
-<br><sub>LangGraph, Gemini, multi-agent, YOLO11, PyTorch, Hugging Face, ONNX Runtime, OR-Tools, FastAPI, React, MapLibre, Docker</sub>
+- **A region-tagged set transformer for shared choice decoding across the Brain-Wide Map, and the limits of region-level transfer.** Single author, preprint, 2026. [Paper](https://doi.org/10.5281/zenodo.24616025), [code](https://github.com/Mustafa-elsherif/volition), [demonstration](https://mustafa-elsherif.github.io/volition/)
+- **Robustness of deep reinforcement learning routing to telemetry poisoning in SDN.** Co-author, submitted, 2026. [Repository](https://github.com/BakhoMounir/RL_SEC)
+- **Field Shift: crop rotation decision support.** Team project, NASA Space Apps winner in Cairo, 2026. [Repository](https://github.com/omardiab9951/Field-Shift-Adapting-Farms-with-NASA-Data-2026)
+- **Anti-money-laundering analytics cluster.** Team project, 2026. [Repository](https://github.com/Mohamed-sa3d200/Anti-Money-Laundering-Analytics-and-Detection-Cluster)
 
-### [Volition](https://github.com/Mustafa-elsherif/volition) · [live demo](https://mustafa-elsherif.github.io/volition/) · [preprint](https://doi.org/10.5281/zenodo.24616025)
-A region-tagged set transformer that reads neural population activity in the 0.1 s before a mouse moves and predicts which way it chose. One shared model reads sessions with completely different neurons, runs in the browser, and shows the attention over neurons and brain regions behind each prediction. Built on the IBL Brain-Wide Map, ten sessions from ten mice.
+## Notable projects
 
-Held-out ROC AUC 0.78 [0.75, 0.81], calibration error 0.044. The paper also reports what did not work: pretraining gave no gain and transfer to an unseen animal stays near chance.
-<br><sub>PyTorch, set transformers, ONNX Runtime Web, FastAPI</sub>
-
-### [SkyWarden](https://github.com/Mustafa-elsherif/skywarden) · [live demo](https://mustafa-elsherif.github.io/skywarden/)
-Drone detection that runs entirely in the browser. A fine-tuned YOLOv8n finds drones in an image or video frame, and a rule-based threat read-out explains the result. The same ONNX model serves a FastAPI endpoint and a grounded analyst assistant.
-
-Precision 0.957, recall 0.887, mAP@50 0.932 on 203 held-out images.
-<br><sub>YOLOv8, PyTorch, Ultralytics, ONNX Runtime Web, FastAPI, RAG with Gemini</sub>
-
-### [Tenura](https://github.com/Mustafa-elsherif/tenura) · [live demo](https://mustafa-elsherif.github.io/tenura/)
-Employee attrition and workforce risk. Scores every employee, explains each score with SHAP drivers, maps it to a retention action, and answers questions through an assistant grounded in the data. Full English and Arabic interface with right-to-left layout.
-
-Test ROC AUC 0.790 with a calibrated model chosen by cross-validation against Random Forest and XGBoost.
-<br><sub>scikit-learn, XGBoost, SHAP, Gemini assistant, FastAPI, React, Docker, GitHub Actions</sub>
-
-### [Facet](https://github.com/Mustafa-elsherif/facet) · [live demo](https://mustafa-elsherif.github.io/facet/)
-Diamond price intelligence: a fair-value estimate with an 80% range, the attributes that moved the price, a deal finder that ranks stones listed below their modelled worth, and plain-English search. The production XGBoost trees run in the browser, so the demo matches the API exactly.
-
-R² 0.983 and MAE $259 on held-out stones, against $460 for a Ridge baseline.
-<br><sub>XGBoost, SHAP, Gemini assistant, FastAPI, pytest</sub>
-
-### [Pharos](https://github.com/Mustafa-elsherif/pharos-demand-intelligence) · [live demo](https://mustafa-elsherif.github.io/pharos-demand-intelligence/)
-Pharmacy demand intelligence from six years of daily sales: a 30-day forecast per drug group with an uncertainty band, restock and expiry alerts, unusual-sales detection, and a drug-information assistant that declines dosing questions.
-
-25.1% lower MAE than a seasonal-naive baseline, averaged over eight drug groups.
-<br><sub>XGBoost, Isolation Forest, time series, FastAPI, RAG with Gemini</sub>
-
-### [Larder](https://github.com/Mustafa-elsherif/larder) · [live demo](https://mustafa-elsherif.github.io/larder/)
-Recipe discovery from what is already in your kitchen: pantry search, "more like this" recommendations from a recipe embedding, nutrition estimates where the data has none, and a multilingual cooking assistant.
-
-Recommended neighbours share category tags 6x more often than random pairs; nutrition estimates beat a median baseline on every nutrient.
-<br><sub>TF-IDF, truncated SVD embeddings, ridge regression, FastAPI, RAG with Gemini</sub>
-
----
-
-## Studies and interactive tools
-
-| Project | The question it answers | Result on held-out data |
+| Project | Purpose | Result |
 |---|---|---|
-| [Kerbfolio](https://github.com/Mustafa-elsherif/kerbfolio) · [open](https://mustafa-elsherif.github.io/kerbfolio/) | How often is a recorded road injury serious or fatal, by road user, age, lighting and speed limit? | Trained on 2023, tested on all 123,323 casualties of 2025: macro F1 0.608 |
-| [Touchline Fold](https://github.com/Mustafa-elsherif/touchlinefold) · [open](https://mustafa-elsherif.github.io/touchlinefold/) | What could team ratings have said about the 2026 World Cup before kickoff? | Elo and Poisson model, 60.6% match accuracy over 104 games, with every miss shown |
-| [Relayfinch](https://github.com/Mustafa-elsherif/relayfinch) · [open](https://mustafa-elsherif.github.io/relayfinch/) | Should a customer message go to the support agent, the sales agent, or a person? | 33 KB neural router, macro F1 0.950, runs in the browser |
-| [Nidarae](https://github.com/Mustafa-elsherif/nidarae) · [open](https://mustafa-elsherif.github.io/nidarae/) | Can a maternal health guide answer in English, Kiswahili and Arabic with a source for every answer? | Multilingual E5 with a trained projection, 78 of 84 validation queries ranked first |
-| [Loupeleaf](https://github.com/Mustafa-elsherif/loupeleaf) · [open](https://mustafa-elsherif.github.io/loupeleaf/) | Why is the typical Ideal-cut diamond cheaper than the typical Fair-cut one? | Gradient boosting, R² 0.981 on group-held-out stones |
-| [Mazeweft](https://github.com/Mustafa-elsherif/mazeweft) · [open](https://mustafa-elsherif.github.io/mazeweft/) | How do six search algorithms trade path length against traversal cost? | A*, Dijkstra, BFS, bidirectional BFS, DFS and greedy, replayed step by step |
-| [Voltquill](https://github.com/Mustafa-elsherif/voltquill) · [open](https://mustafa-elsherif.github.io/voltquill/) | How do 10-bit ADC readings become voltage, current and resistance? | Browser instrument with Arduino Uno firmware and a simulator |
+| [StrataForge](https://github.com/Mustafa-elsherif/strataforge) ([live](https://strataforge-demo.onrender.com)) | Lower-carbon concrete design | Predicts strength with a mean error of 3.99 MPa on unseen recipes, then searches thousands of mixtures for the best balance of cost, carbon and strength. |
+| [Axiomyn](https://github.com/Mustafa-elsherif/axiomyn) ([live](https://axiomyn-demo.onrender.com)) | Verified decision support for industry | A model proposes and formally verified safety rules review. All 128 rule combinations are checked, and an SMT solver proves the invariants. |
+| [Nidarae](https://github.com/Mustafa-elsherif/nidarae) ([live](https://mustafa-elsherif.github.io/nidarae/)) | Multilingual maternal health retrieval | Cited answers in English, Kiswahili and Arabic. The intended topic ranked first for 140 of 156 new questions, against 98 for keyword search. |
+| [Isnad](https://github.com/Mustafa-elsherif/isnad) ([live](https://mustafa-elsherif.github.io/isnad/)) | Cited retrieval over historical Arabic texts | Verbatim passages from 904,000 words, cited by volume and page. The first passage answers 52% of unseen questions, against 36% for a general ranker. |
+| [Hares](https://github.com/Mustafa-elsherif/hares-mcp) ([live](https://mustafa-elsherif.github.io/hares-mcp/)) | Security proxy for AI agents | Stands between an agent and its tools, permits only what policy allows, and keeps a tamper-evident audit log. 71 automated tests. |
+| [Rasad](https://github.com/Mustafa-elsherif/rasad-soc) ([live](https://mustafa-elsherif.github.io/rasad-soc/)) | Evaluation of threat-detection rules | Replays 99 recorded attacks through 2,425 public detection rules, measures what they catch, and ranks which alert to read first. |
+| [RigSift](https://github.com/Mustafa-elsherif/RigSift) ([live](https://mustafa-elsherif.github.io/RigSift/)) | Condition monitoring of hydraulic systems | A temporal network over 95.9 million sensor readings. Macro F1 of 0.929 for the valve on unseen combinations of faults. |
+| [Cuebraid](https://github.com/Mustafa-elsherif/cuebraid) ([live](https://mustafa-elsherif.github.io/cuebraid/)) | Accessibility repair for web pages | Finds form fields without accessible names, retrieves the relevant W3C guidance and proposes a verified source patch for approval. |
+| [Kerbfolio](https://github.com/Mustafa-elsherif/kerbfolio) ([live](https://mustafa-elsherif.github.io/kerbfolio/)) | Road injury severity in Great Britain | Trained on 2023 and tested on 123,323 casualties from 2025, with no collision shared between years. Macro F1 of 0.608. |
 
----
+## Additional projects
 
-## Research and team projects
+<details open>
+<summary><b>AI agents</b> (3)</summary>
 
-**Region-tagged set transformer for shared choice decoding** (2026, single author). Preprint on Zenodo, code and browser demo in [Volition](https://github.com/Mustafa-elsherif/volition).
-
-**Robustness of deep reinforcement learning routing to telemetry poisoning in SDN** (2026, co-author, paper submitted). I ran the poisoning experiments: PPO routing agents on an NSFNET-style topology, several traffic loads and attack strengths, compared with shortest-path heuristics. [Repository](https://github.com/BakhoMounir/RL_SEC)
-
-**Field Shift, NASA Space Apps Challenge 2026** (team, winner in Cairo). Crop-rotation decision support for the North Nile Delta. My part was the Sentinel-2 and Landsat pipeline on Google Earth Engine. [Repository](https://github.com/omardiab9951/Field-Shift-Adapting-Farms-with-NASA-Data-2026)
-
-**Anti-money-laundering cluster** (team). Spark, Kafka and ClickHouse across two machines, batch ETL and streaming detection on the IBM AML transactions data. [Repository](https://github.com/Mohamed-sa3d200/Anti-Money-Laundering-Analytics-and-Detection-Cluster)
-
-**One service, four deployments** (team, cloud computing). The same service on a VM, in containers, on Kubernetes and as a hybrid, compared with our own measurements. I owned the container stage. [Repository](https://github.com/kareem-diaa/Password-Strength-Checker)
-
----
-
-## Skills, and where to see them
-
-| Area | What I use | Shown in |
+| Project | Purpose | Result |
 |---|---|---|
-| **LLMs and agents** | LangGraph multi-agent pipelines, Google Gemini (`google-genai`), tool calling, Pydantic structured outputs, validation gates and guardrails | AEGIS X, Tenura, Facet, Pharos, Larder, SkyWarden, Volition |
-| **RAG and retrieval** | Retrieval-grounded assistants that cite their sources, TF-IDF and embedding retrieval, hybrid lexical and semantic ranking, offline fallback when no API key is set | SkyWarden, Pharos, Larder, Tenura, Nidarae |
-| **Hugging Face** | Transformers pipelines (zero-shot BART), multilingual E5 embeddings with `@huggingface/tokenizers`, mT5-small fine-tuning, datasets from the Hub (D-Fire) | Relayfinch, Nidarae, AEGIS X |
-| **Deep learning** | PyTorch, set transformers and attention, self-supervised pretraining, YOLOv8 and YOLO11 object detection, transfer learning, ONNX export | Volition, SkyWarden, AEGIS X |
-| **Machine learning** | scikit-learn, XGBoost, gradient boosting, Random Forest, logistic regression, probability calibration, SHAP explanations, Isolation Forest | Tenura, Facet, Pharos, Kerbfolio, Loupeleaf |
-| **Data science and statistics** | pandas, NumPy, SciPy, statsmodels, bootstrap confidence intervals, Wilcoxon and McNemar tests, time-based and group-based splits that do not leak | Volition, Kerbfolio, Relayfinch, Loupeleaf, Touchline Fold |
-| **NLP** | Intent classification, multilingual semantic search (English, Kiswahili, Arabic), Arabic right-to-left interfaces, Egyptian Arabic message generation | Relayfinch, Nidarae, AEGIS X, Tenura |
-| **Forecasting** | Lag, rolling and calendar features, seasonal baselines, 30-day outlooks with uncertainty bands, Elo and Poisson match models | Pharos, Touchline Fold |
-| **Optimisation and geospatial** | OR-Tools min-cost flow, NetworkX, GeoPandas, Uber H3, OpenStreetMap, Google Earth Engine (Sentinel-2, Landsat) | AEGIS X, Field Shift |
-| **Reinforcement learning** | PPO routing agents, adversarial telemetry poisoning experiments | RL routing paper |
-| **Big data** | Apache Spark, Kafka, ClickHouse, multi-node Docker clusters, Hadoop and Airflow | AML cluster, NTI Big Data track |
-| **Shipping** | FastAPI, React, TypeScript, Vite, ONNX Runtime Web, Docker, Kubernetes, Render, GitHub Actions, GitHub Pages, pytest, Playwright | All featured projects, CET322 deployments |
+| [TraceHarbor](https://github.com/Mustafa-elsherif/TraceHarbor) ([live](https://mustafa-elsherif.github.io/TraceHarbor/)) | Read-only incident review for AI assistants | Bounded access to logs through an MCP server |
+| [Misr MCP](https://github.com/Mustafa-elsherif/misr-mcp) ([live](https://mustafa-elsherif.github.io/misr-mcp/)) | Rooftop solar estimates as tools for AI agents | Five tools validated step by step against pvlib |
+| [ChronoSeed](https://github.com/Mustafa-elsherif/chronoseed) | Time-aware memory for AI assistants | Portable, in a single encrypted file |
 
-**Languages:** Python, SQL, JavaScript, TypeScript, Java, C++
+</details>
 
-## Certificates
+<details open>
+<summary><b>Language</b> (4)</summary>
 
-Supervised Machine Learning: Regression and Classification (DeepLearning.AI and Stanford), Unsupervised Learning, Recommenders and Reinforcement Learning (DeepLearning.AI), AI For Everyone (DeepLearning.AI), Introduction to IT and AWS Cloud (AWS), Introduction to IoT and Embedded Systems (UC Irvine), Big Data V5.5 (NTI and Huawei), AI Ambassador Program (NTI).
+| Project | Purpose | Result |
+|---|---|---|
+| [Nawah](https://github.com/Mustafa-elsherif/nawah-llm) ([live](https://mustafa-elsherif.github.io/nawah-llm/)) | Arabic language model built from scratch | 3.4 million parameters, running in the browser |
+| [Relayfinch](https://github.com/Mustafa-elsherif/relayfinch) ([live](https://mustafa-elsherif.github.io/relayfinch/)) | Routing of customer messages to the right team | Macro F1 of 0.950 with a 33 KB network |
+| [CivicWeft](https://github.com/Mustafa-elsherif/CivicWeft) ([live](https://mustafa-elsherif.github.io/CivicWeft/)) | Questions over public indicators in Arabic and English | Every figure returned with its source and year |
+| [DocTrellis](https://github.com/Mustafa-elsherif/DocTrellis) ([live](https://mustafa-elsherif.github.io/DocTrellis/)) | Private search over organisational handbooks | Exact passages cited by line, processed locally |
+
+</details>
+
+<details open>
+<summary><b>Vision</b> (4)</summary>
+
+| Project | Purpose | Result |
+|---|---|---|
+| [Basira](https://github.com/Mustafa-elsherif/basira-vision) ([live](https://mustafa-elsherif.github.io/basira-vision/)) | Recognition of handwritten Arabic letters | 142,780 parameters with calibrated confidence |
+| [GlyphGauge](https://github.com/Mustafa-elsherif/GlyphGauge) ([live](https://mustafa-elsherif.github.io/GlyphGauge/twintest/)) | Pixel-level explanation of a digit classifier | Network and backpropagation written in NumPy |
+| [GrainLens](https://github.com/Mustafa-elsherif/GrainLens) ([live](https://mustafa-elsherif.github.io/GrainLens/)) | Robustness of crop classification to camera scale | Accuracy falls from 92.95% to 49.80% when the scale shifts |
+| [ApexMind](https://github.com/Mustafa-elsherif/ApexMind) ([live](https://mustafa-elsherif.github.io/ApexMind/)) | Learned racing control against a geometric controller | 14.5% lower lap time over 90 paired simulations |
+
+</details>
+
+<details open>
+<summary><b>Prediction and decisions</b> (22)</summary>
+
+| Project | Purpose | Result |
+|---|---|---|
+| [Tenura](https://github.com/Mustafa-elsherif/tenura) ([live](https://mustafa-elsherif.github.io/tenura/)) | Employee attrition risk with explanations | ROC AUC of 0.790 |
+| [Facet](https://github.com/Mustafa-elsherif/facet) ([live](https://mustafa-elsherif.github.io/facet/)) | Diamond valuation | R² of 0.983 and a mean error of $259, against $460 |
+| [Pharos](https://github.com/Mustafa-elsherif/pharos-demand-intelligence) ([live](https://mustafa-elsherif.github.io/pharos-demand-intelligence/)) | Pharmaceutical demand forecasting | 25.1% lower error than a seasonal baseline |
+| [Larder](https://github.com/Mustafa-elsherif/larder) ([live](https://mustafa-elsherif.github.io/larder/)) | Recipe search and recommendation | 2,600 recipes with semantic ranking |
+| [Masnaa](https://github.com/Mustafa-elsherif/masnaa-factory) ([live](https://mustafa-elsherif.github.io/masnaa-factory/)) | Early warning of machine failure | Alarms weighed by the costs of inspection and breakdown |
+| [Hasad](https://github.com/Mustafa-elsherif/hasad-agri) ([live](https://mustafa-elsherif.github.io/hasad-agri/)) | Crop yield forecasts and yield gaps | 17 crops in 136 countries |
+| [Tariq](https://github.com/Mustafa-elsherif/tariq-roads) ([live](https://mustafa-elsherif.github.io/tariq-roads/)) | Hourly traffic forecasts one day ahead | Ranges that hold four times in five |
+| [Madrasa](https://github.com/Mustafa-elsherif/madrasa-learn) ([live](https://mustafa-elsherif.github.io/madrasa-learn/)) | Early identification of students at risk | Tested on an unseen term and audited for fairness |
+| [Souq](https://github.com/Mustafa-elsherif/souq-commerce) ([live](https://mustafa-elsherif.github.io/souq-commerce/)) | Customer retention, value and recommendations | 1.07 million invoice lines, tested on an untouched period |
+| [Wizara](https://github.com/Mustafa-elsherif/wizara-services) ([live](https://mustafa-elsherif.github.io/wizara-services/)) | Waiting times for municipal service requests | Survival analysis that includes unresolved requests |
+| [Rafid](https://github.com/Mustafa-elsherif/rafid-data) ([live](https://mustafa-elsherif.github.io/rafid-data/)) | Repair of inconsistent public health reporting | 1,143 files and 4.3 million rows reconciled |
+| [PMSM Restart](https://github.com/Mustafa-elsherif/pmsm-restart-demo) ([live](https://mustafa-elsherif.github.io/pmsm-restart-demo/)) | Motor temperature estimation after a monitor restart | Bounded estimate, also provided in C99 for controllers |
+| [StockLoom](https://github.com/Mustafa-elsherif/StockLoom) ([live](https://mustafa-elsherif.github.io/StockLoom/)) | Inventory planning from weekly sales | Five forecasting methods compared by backtest |
+| [PedalCast](https://github.com/Mustafa-elsherif/PedalCast) ([live](https://mustafa-elsherif.github.io/PedalCast/)) | Hourly bicycle rental demand | Historical replay with missed peaks identified |
+| [Touchline Fold](https://github.com/Mustafa-elsherif/touchlinefold) ([live](https://mustafa-elsherif.github.io/touchlinefold/)) | Match forecasting for the 2026 World Cup | 60.6% of 104 matches, with every miss shown |
+| [Loupeleaf](https://github.com/Mustafa-elsherif/loupeleaf) ([live](https://mustafa-elsherif.github.io/loupeleaf/)) | Drivers of diamond price | R² of 0.981 on held-out groups |
+| [SanadGrid](https://github.com/Mustafa-elsherif/SanadGrid-EG) ([live](https://mustafa-elsherif.github.io/SanadGrid-EG/)) | Solar and storage sizing for emergency sites | Scenarios against recorded station days |
+| [QamhBalance](https://github.com/Mustafa-elsherif/QamhBalance) ([live](https://mustafa-elsherif.github.io/QamhBalance/)) | Allocation of national wheat storage | 27 regions compared by integer optimisation |
+| [ZellCairo](https://github.com/Mustafa-elsherif/ZellCairo) ([live](https://mustafa-elsherif.github.io/ZellCairo/)) | Placement of shade at transit stops | Budgeted coverage of a metropolitan network |
+| [QantaraFlow](https://github.com/Mustafa-elsherif/QantaraFlow) ([live](https://mustafa-elsherif.github.io/QantaraFlow/)) | Canal traffic forecasts and capacity scenarios | Backtested against published statistics |
+| [Badeel](https://github.com/Mustafa-elsherif/badeel-pharma) ([live](https://mustafa-elsherif.github.io/badeel-pharma/)) | Alternatives for unavailable medicines | 25,070 products matched by ingredient, strength and form |
+| [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-demo/)) | Turbine output 30 minutes ahead (team project) | Mean error after a restart of 121.9 kW, against 124.3 for persistence |
+
+</details>
+
+<details open>
+<summary><b>Systems and tools</b> (6)</summary>
+
+| Project | Purpose | Result |
+|---|---|---|
+| [Sahaba](https://github.com/Mustafa-elsherif/sahaba-cloud) ([live](https://mustafa-elsherif.github.io/sahaba-cloud/)) | Keep-alive policies for serverless platforms | 12.5 billion calls replayed under three policies |
+| [Mazeweft](https://github.com/Mustafa-elsherif/mazeweft) ([live](https://mustafa-elsherif.github.io/mazeweft/)) | Comparison of pathfinding algorithms | Six algorithms replayed step by step |
+| [Voltquill](https://github.com/Mustafa-elsherif/voltquill) ([live](https://mustafa-elsherif.github.io/voltquill/)) | Browser instrument for Arduino measurements | Firmware, simulator and data capture |
+| [Rowglint](https://github.com/Mustafa-elsherif/Rowglint) ([live](https://mustafa-elsherif.github.io/Rowglint/)) | Exact comparison of two data lists | Every duplicate accounted for, offline |
+| [One Service, Four Ways](https://github.com/kareem-diaa/Password-Strength-Checker) | One service on a VM, containers, Kubernetes and hybrid (team project) | Compared by measurement. My part: the container stage |
+| [Recipe Platform](https://github.com/omardiab9951/Recipe-Sharing-Platform-) | Community web application (team project) | PHP and MySQL, with accounts, search and ratings |
+
+</details>
+
+## Expertise
+
+| Area | Methods and tools |
+|---|---|
+| AI agents and language models | LangGraph, Gemini, tool calling, Model Context Protocol, retrieval with citations, validation gates |
+| Deep learning | PyTorch, transformers, self-supervised pretraining, transfer learning, ONNX |
+| Vision and remote sensing | YOLO, compact convolutional networks, Sentinel-2, elevation models, Google Earth Engine |
+| Machine learning and statistics | Gradient boosting, calibration, SHAP, survival analysis, bootstrap intervals |
+| Reinforcement learning | Self-play with tree search, PPO, adversarial evaluation |
+| Optimisation and forecasting | OR-Tools, linear and integer programming, network flow, prediction intervals |
+| Security | Exploit prediction, Sigma rules, threat modelling, agent security |
+| Simulation and systems | Numerical methods and simulators in C and C++, WebAssembly |
+| Engineering | Python, SQL, TypeScript, FastAPI, React, PostgreSQL, Spark, Kafka, Docker, Kubernetes, GitHub Actions |
+
+## Contact
+
+[mustafaelsherif99@gmail.com](mailto:mustafaelsherif99@gmail.com) | [LinkedIn](https://www.linkedin.com/in/mustafa-elsherif-77b74729a) | [Portfolio](https://mustafa-elsherif.github.io)
