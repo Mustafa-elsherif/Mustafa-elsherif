@@ -38,7 +38,7 @@ Fourteen projects chosen from 64 (58 individual, 6 in teams) for engineering dep
 <td width="50%" valign="top">
 <a href="https://chronoseed-app.onrender.com/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/chronoseed.webp" alt="ChronoSeed: facts with the dates in which they held, and the ones they replaced"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/chronoseed">ChronoSeed</a></b>: Portable, time-aware memory for AI<br>
-<sub><b>13 / 14</b> reworded questions found the right memory among the first three.<br>Python, SQLite, ONNX Runtime, natural language inference, MCP, WebCrypto, PWA</sub>
+<sub><b>13 / 14</b> reworded questions found the right memory among the first three.<br>Python (pip install chronoseed), SQLite, ONNX Runtime, natural language inference, MCP, WebCrypto, PWA</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://mustafa-elsherif.github.io/volition/"><img src="https://raw.githubusercontent.com/Mustafa-elsherif/Mustafa-elsherif.github.io/main/media/volition.webp" alt="Volition: recorded neural activity resolving into a predicted choice"></a><br>
