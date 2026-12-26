@@ -12,7 +12,7 @@ I design and deliver AI systems from research to production: language-model agen
 - Single-author preprint on neural choice decoding, [Zenodo, 2026](https://doi.org/10.5281/zenodo.24616025)
 - Co-author of a paper accepted by IEEE on the robustness of learned network routing to poisoned telemetry, 2026
 - Winner in Cairo, NASA Space Apps Challenge 2026, with the Field Shift team
-- Final round, AI Summit Hackathon 2026, Agentic AI track
+- Participant, AI Summit Hackathon 2026, Agentic AI track
 - Data Science and AI Intern, Egyptian Arab Land Bank, 2025
 - B.Tech in Data Science and AI, ElSewedy University of Technology, Cairo, expected 2028
 
