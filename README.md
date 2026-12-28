@@ -222,7 +222,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 </details>
 
 <details open>
-<summary><b>Prediction and decisions</b> (21)</summary>
+<summary><b>Prediction and decisions</b> (20)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
