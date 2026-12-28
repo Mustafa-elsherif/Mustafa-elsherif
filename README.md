@@ -1,4 +1,4 @@
-<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. 64 projects: 58 individual, 6 in teams."></a>
+<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 65 projects: 59 individual, 6 in teams."></a>
 
 <p align="center">
 <a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -12,7 +12,7 @@ I design and deliver AI systems from research to production: language-model agen
 - Single-author preprint on neural choice decoding, [Zenodo, 2026](https://doi.org/10.5281/zenodo.24616025)
 - Co-author of a paper accepted by IEEE on the robustness of learned network routing to poisoned telemetry, 2026
 - Winner in Cairo, NASA Space Apps Challenge 2026, with the Field Shift team
-- Participant, AI Summit Hackathon 2026, Agentic AI track
+- Finalist, NeuraViz AI Challenge 2026-27, with Badeel
 - Data Science and AI Intern, Egyptian Arab Land Bank, 2025
 - B.Tech in Data Science and AI, ElSewedy University of Technology, Cairo, expected 2028
 
@@ -20,7 +20,7 @@ I design and deliver AI systems from research to production: language-model agen
 
 ## Selected work
 
-The sixteen strongest of 64 projects (58 individual, 6 in teams), in order. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
+Eighteen of 65 projects (59 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
 <table>
 <tr>
@@ -33,6 +33,18 @@ The sixteen strongest of 64 projects (58 individual, 6 in teams), in order. The 
 <a href="https://mustafa-elsherif.github.io/splicairn/demo/"><img src="assets/work/splicairn.webp" width="100%" alt="Splicairn: the workspace with the next action, project memory and review queue"></a><br>
 <b><a href="https://github.com/Mustafa-elsherif/splicairn">Splicairn</a></b>: Persistent project memory for AI coding agents<br>
 <sub><b>67.6%</b> fewer context tokens than standard retrieval, with every mandatory rule retained (42 of 42).<br>Python (pip install splicairn), SQLite, dense and lexical retrieval, MCP, tree-sitter</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/wahag/"><img src="assets/work/wahag.webp" width="100%" alt="Wahag: the map of Egypt's gas flares, with one oil field opened beside it"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/wahag">Wahag</a></b>: Gas flares measured from satellites and ranked for power<br>
+<sub><b>204</b> places in Egypt followed every month since 2018.<br>Sentinel-2, remote sensing, spatial optimisation, Python, JavaScript</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://mustafa-elsherif.github.io/badeel-pharma/"><img src="assets/work/badeel.webp" width="100%" alt="Badeel: the search page, under the front of a Cairo pharmacy"></a><br>
+<b><a href="https://github.com/Mustafa-elsherif/badeel-pharma">Badeel</a></b>: Alternatives to a medicine that is out of stock<br>
+<sub><b>25,070</b> products matched by ingredient, strength and form.<br>Python, JavaScript, name recognition for Arabic and English spellings, MCP</sub>
 </td>
 </tr>
 <tr>
@@ -215,7 +227,6 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 | Project | Purpose | Result |
 |---|---|---|
 | [PMSM Restart](https://github.com/Mustafa-elsherif/pmsm-restart-demo) ([live](https://mustafa-elsherif.github.io/pmsm-restart-demo/)) | Motor temperature estimation after a monitor restart | Bounded estimate, also provided in C99 for controllers |
-| [Badeel](https://github.com/Mustafa-elsherif/badeel-pharma) ([live](https://mustafa-elsherif.github.io/badeel-pharma/)) | Alternatives for unavailable medicines | 25,070 products matched by ingredient, strength and form |
 | [Masnaa](https://github.com/Mustafa-elsherif/masnaa-factory) ([live](https://mustafa-elsherif.github.io/masnaa-factory/)) | Early warning of machine failure | Alarms weighed by the costs of inspection and breakdown |
 | [Tariq](https://github.com/Mustafa-elsherif/tariq-roads) ([live](https://mustafa-elsherif.github.io/tariq-roads/)) | Hourly traffic forecasts one day ahead | 57% lower error on holidays than the usual count |
 | [Kerbfolio](https://github.com/Mustafa-elsherif/kerbfolio) ([live](https://mustafa-elsherif.github.io/kerbfolio/)) | Road injury severity in Great Britain | Trained on 2023, tested on 123,323 casualties of 2025 |
@@ -253,7 +264,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 
 ## Expertise
 
-![64 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 7, language and retrieval 6, simulation and systems 6, AI agents 5, security 3, reinforcement learning 3](assets/disciplines.webp)
+![65 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 8, language and retrieval 6, simulation and systems 6, AI agents 5, security 3, reinforcement learning 3](assets/disciplines.webp)
 
 | Field | Methods | Tools | Seen in |
 |---|---|---|---|
