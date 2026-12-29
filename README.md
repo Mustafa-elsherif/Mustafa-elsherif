@@ -1,4 +1,4 @@
-<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 70 projects: 64 individual, 6 in teams."></a>
+<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 70 projects: 65 individual, 5 in teams."></a>
 
 <p align="center">
 <a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -20,7 +20,7 @@ I design and deliver AI systems from research to production: language-model agen
 
 ## Selected work
 
-Eighteen of 70 projects (64 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
+Eighteen of 70 projects (65 individual, 5 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
 <table>
 <tr>
@@ -248,7 +248,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 | [PedalCast](https://github.com/Mustafa-elsherif/PedalCast) ([live](https://mustafa-elsherif.github.io/PedalCast/)) | Hourly bicycle rental demand | Hourly ranges and capacity scenarios for planners |
 | [Loupeleaf](https://github.com/Mustafa-elsherif/loupeleaf) ([live](https://mustafa-elsherif.github.io/loupeleaf/)) | Drivers of diamond price | R² of 0.981 on held-out groups |
 | [MizanFlow](https://github.com/Mustafa-elsherif/mizanflow) ([live](https://mizanflow-app.onrender.com/)) | Margins, stock and discounts for online shops, in Arabic | Exact to the halala, and no total while a cost is missing |
-| [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-forecasting/)) | Turbine output 30 minutes ahead, after a stop (team project) | Models written in NumPy, tested on 156,568 unseen forecasts |
+| [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-forecasting/)) | Turbine output 30 minutes ahead, after a stop | Models written in NumPy, tested on 156,568 unseen forecasts |
 
 </details>
 
