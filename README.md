@@ -227,7 +227,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 
 | Project | Purpose | Result |
 |---|---|---|
-| [PMSM Restart](https://github.com/Mustafa-elsherif/pmsm-restart-demo) ([live](https://mustafa-elsherif.github.io/pmsm-restart-demo/)) | Motor temperature estimation after a monitor restart | Bounded estimate, also provided in C99 for controllers |
+| [PMSM Restart](https://github.com/Mustafa-elsherif/pmsm-restart-estimation) ([live](https://mustafa-elsherif.github.io/pmsm-restart-estimation/)) | Motor temperature estimation after a monitor restart | Bounded estimate, also provided in C99 for controllers |
 | [Masnaa](https://github.com/Mustafa-elsherif/masnaa-factory) ([live](https://mustafa-elsherif.github.io/masnaa-factory/)) | Early warning of machine failure | Alarms weighed by the costs of inspection and breakdown |
 | [Tariq](https://github.com/Mustafa-elsherif/tariq-roads) ([live](https://mustafa-elsherif.github.io/tariq-roads/)) | Hourly traffic forecasts one day ahead | 57% lower error on holidays than the usual count |
 | [Kerbfolio](https://github.com/Mustafa-elsherif/kerbfolio) ([live](https://mustafa-elsherif.github.io/kerbfolio/)) | Road injury severity in Great Britain | Trained on 2023, tested on 123,323 casualties of 2025 |
