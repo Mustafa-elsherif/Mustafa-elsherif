@@ -1,4 +1,4 @@
-<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 65 projects: 59 individual, 6 in teams."></a>
+<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 67 projects: 61 individual, 6 in teams."></a>
 
 <p align="center">
 <a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -20,7 +20,7 @@ I design and deliver AI systems from research to production: language-model agen
 
 ## Selected work
 
-Eighteen of 65 projects (59 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
+Eighteen of 67 projects (61 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
 <table>
 <tr>
@@ -189,10 +189,11 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 ## Additional projects
 
 <details open>
-<summary><b>AI agents</b> (3)</summary>
+<summary><b>AI agents</b> (4)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
+| [Sanad](https://github.com/Mustafa-elsherif/sanad) ([live](https://mustafa-elsherif.github.io/sanad/)) | Five agents that decide supplier invoices and explain why | Three of three frauds refused with shared memory, one of three without |
 | [Misr MCP](https://github.com/Mustafa-elsherif/misr-mcp) ([live](https://mustafa-elsherif.github.io/misr-mcp/)) | Rooftop solar estimates as tools for AI agents | Five tools validated step by step against pvlib |
 | [CivicWeft](https://github.com/Mustafa-elsherif/CivicWeft) ([live](https://mustafa-elsherif.github.io/CivicWeft/)) | Questions over public indicators in Arabic and English | Every figure returned with its source and year |
 | [DocTrellis](https://github.com/Mustafa-elsherif/DocTrellis) ([live](https://mustafa-elsherif.github.io/DocTrellis/)) | Private search over organisational handbooks | Exact passages cited by line, processed locally |
@@ -245,18 +246,19 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 | [StockLoom](https://github.com/Mustafa-elsherif/StockLoom) ([live](https://mustafa-elsherif.github.io/StockLoom/)) | Inventory planning from weekly sales | Five forecasting methods compared by backtest |
 | [PedalCast](https://github.com/Mustafa-elsherif/PedalCast) ([live](https://mustafa-elsherif.github.io/PedalCast/)) | Hourly bicycle rental demand | Hourly ranges and capacity scenarios for planners |
 | [Loupeleaf](https://github.com/Mustafa-elsherif/loupeleaf) ([live](https://mustafa-elsherif.github.io/loupeleaf/)) | Drivers of diamond price | R² of 0.981 on held-out groups |
-| [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-demo/)) | Turbine output 30 minutes ahead (team project) | Real turbine data, with a live demonstration |
+| [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-forecasting/)) | Turbine output 30 minutes ahead, after a stop (team project) | Models written in NumPy, tested on 156,568 unseen forecasts |
 
 </details>
 
 <details open>
-<summary><b>Systems and tools</b> (5)</summary>
+<summary><b>Systems and tools</b> (6)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
 | [Rowglint](https://github.com/Mustafa-elsherif/Rowglint) ([live](https://mustafa-elsherif.github.io/Rowglint/)) | Exact comparison of two data lists | Every duplicate accounted for, offline |
 | [Voltquill](https://github.com/Mustafa-elsherif/voltquill) ([live](https://mustafa-elsherif.github.io/voltquill/)) | Browser instrument for Arduino measurements | Firmware, simulator and data capture |
 | [Mazeweft](https://github.com/Mustafa-elsherif/mazeweft) ([live](https://mustafa-elsherif.github.io/mazeweft/)) | Comparison of pathfinding algorithms | Six algorithms replayed step by step |
+| [Zill](https://github.com/Mustafa-elsherif/zill) ([live](https://mustafa-elsherif.github.io/zill/)) | The 2027 solar eclipse, timed for 247 places in Egypt | Within 8 seconds of the published times for Luxor |
 | [One Service, Four Ways](https://github.com/kareem-diaa/Password-Strength-Checker) | One service on a VM, containers, Kubernetes and hybrid (team project) | Compared by measurement. My part: the container stage |
 | [Recipe Platform](https://github.com/omardiab9951/Recipe-Sharing-Platform-) | Community web application (team project) | PHP and MySQL, with accounts, search and ratings |
 
@@ -264,7 +266,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 
 ## Expertise
 
-![65 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 8, language and retrieval 6, simulation and systems 6, AI agents 5, security 3, reinforcement learning 3](assets/disciplines.webp)
+![67 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 8, simulation and systems 7, language and retrieval 6, AI agents 6, security 3, reinforcement learning 3](assets/disciplines.webp)
 
 | Field | Methods | Tools | Seen in |
 |---|---|---|---|
