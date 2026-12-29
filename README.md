@@ -1,4 +1,4 @@
-<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 67 projects: 61 individual, 6 in teams."></a>
+<a href="https://mustafa-elsherif.github.io"><img src="assets/banner.webp" width="100%" alt="Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. Published research: preprint on neural decoding, 2026. NASA Space Apps Challenge: winner in Cairo, 2026. NeuraViz AI Challenge: finalist, 2026-27. 70 projects: 64 individual, 6 in teams."></a>
 
 <p align="center">
 <a href="https://mustafa-elsherif.github.io"><b>Portfolio</b></a> &nbsp;|&nbsp;
@@ -20,7 +20,7 @@ I design and deliver AI systems from research to production: language-model agen
 
 ## Selected work
 
-Eighteen of 67 projects (61 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
+Eighteen of 70 projects (64 individual, 6 in teams), the strongest first. The [portfolio](https://mustafa-elsherif.github.io) presents each as a case study.
 
 <table>
 <tr>
@@ -223,11 +223,12 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 </details>
 
 <details open>
-<summary><b>Prediction and decisions</b> (20)</summary>
+<summary><b>Prediction and decisions</b> (22)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
 | [PMSM Restart](https://github.com/Mustafa-elsherif/pmsm-restart-estimation) ([live](https://mustafa-elsherif.github.io/pmsm-restart-estimation/)) | Motor temperature estimation after a monitor restart | Bounded estimate, also provided in C99 for controllers |
+| [Aman](https://github.com/Mustafa-elsherif/aman-demining) ([live](https://mustafa-elsherif.github.io/aman-demining/)) | Planning where demining teams survey next, and correcting the old map | 66% of contaminated cells found in simulation, against 50% for the best simple rule |
 | [Masnaa](https://github.com/Mustafa-elsherif/masnaa-factory) ([live](https://mustafa-elsherif.github.io/masnaa-factory/)) | Early warning of machine failure | Alarms weighed by the costs of inspection and breakdown |
 | [Tariq](https://github.com/Mustafa-elsherif/tariq-roads) ([live](https://mustafa-elsherif.github.io/tariq-roads/)) | Hourly traffic forecasts one day ahead | 57% lower error on holidays than the usual count |
 | [Kerbfolio](https://github.com/Mustafa-elsherif/kerbfolio) ([live](https://mustafa-elsherif.github.io/kerbfolio/)) | Road injury severity in Great Britain | Trained on 2023, tested on 123,323 casualties of 2025 |
@@ -246,12 +247,13 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 | [StockLoom](https://github.com/Mustafa-elsherif/StockLoom) ([live](https://mustafa-elsherif.github.io/StockLoom/)) | Inventory planning from weekly sales | Five forecasting methods compared by backtest |
 | [PedalCast](https://github.com/Mustafa-elsherif/PedalCast) ([live](https://mustafa-elsherif.github.io/PedalCast/)) | Hourly bicycle rental demand | Hourly ranges and capacity scenarios for planners |
 | [Loupeleaf](https://github.com/Mustafa-elsherif/loupeleaf) ([live](https://mustafa-elsherif.github.io/loupeleaf/)) | Drivers of diamond price | R² of 0.981 on held-out groups |
+| [MizanFlow](https://github.com/Mustafa-elsherif/mizanflow) ([live](https://mizanflow-app.onrender.com/)) | Margins, stock and discounts for online shops, in Arabic | Exact to the halala, and no total while a cost is missing |
 | [Wind Power](https://github.com/Mustafa-elsherif/wind-power-forecasting) ([live](https://mustafa-elsherif.github.io/wind-power-forecasting/)) | Turbine output 30 minutes ahead, after a stop (team project) | Models written in NumPy, tested on 156,568 unseen forecasts |
 
 </details>
 
 <details open>
-<summary><b>Systems and tools</b> (6)</summary>
+<summary><b>Systems and tools</b> (7)</summary>
 
 | Project | Purpose | Result |
 |---|---|---|
@@ -259,6 +261,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 | [Voltquill](https://github.com/Mustafa-elsherif/voltquill) ([live](https://mustafa-elsherif.github.io/voltquill/)) | Browser instrument for Arduino measurements | Firmware, simulator and data capture |
 | [Mazeweft](https://github.com/Mustafa-elsherif/mazeweft) ([live](https://mustafa-elsherif.github.io/mazeweft/)) | Comparison of pathfinding algorithms | Six algorithms replayed step by step |
 | [Zill](https://github.com/Mustafa-elsherif/zill) ([live](https://mustafa-elsherif.github.io/zill/)) | The 2027 solar eclipse, timed for 247 places in Egypt | Within 8 seconds of the published times for Luxor |
+| [SatrProof](https://github.com/Mustafa-elsherif/SatrProof) ([live](https://mustafa-elsherif.github.io/SatrProof/)) | Checking a payout statement against the bank deposit | Reads old and new report layouts; the file never leaves the machine |
 | [One Service, Four Ways](https://github.com/kareem-diaa/Password-Strength-Checker) | One service on a VM, containers, Kubernetes and hybrid (team project) | Compared by measurement. My part: the container stage |
 | [Recipe Platform](https://github.com/omardiab9951/Recipe-Sharing-Platform-) | Community web application (team project) | PHP and MySQL, with accounts, search and ratings |
 
@@ -266,7 +269,7 @@ The Model Context Protocol lets an AI assistant use real tools. Fourteen servers
 
 ## Expertise
 
-![67 projects by primary discipline: prediction and forecasting 18, optimisation and planning 8, software and tools 8, vision, remote sensing and deep learning 8, simulation and systems 7, language and retrieval 6, AI agents 6, security 3, reinforcement learning 3](assets/disciplines.webp)
+![70 projects by primary discipline: prediction and forecasting 18, software and tools 10, optimisation and planning 9, vision, remote sensing and deep learning 8, simulation and systems 7, language and retrieval 6, AI agents 6, security 3, reinforcement learning 3](assets/disciplines.webp)
 
 | Field | Methods | Tools | Seen in |
 |---|---|---|---|
