@@ -13,6 +13,7 @@ I design and deliver AI systems from research to production: language-model agen
 - Co-author of a paper accepted by IEEE on the robustness of learned network routing to poisoned telemetry, 2026
 - Local winner, NASA Space Apps Cairo 2026, with the project Field Shift (team Neural Nile)
 - Finalist, NeuraViz AI Challenge 2026-27, with Badeel
+- [Huawei Big Data Associate](https://mustafa-elsherif.github.io/media/huawei-big-data-certificate.jpg), NTI and Huawei Egyptian Talent Academy, 2026: 80 hours, score 100%
 - Data Science and AI Intern, Egyptian Arab Land Bank, 2025
 - B.Tech in Data Science and AI, ElSewedy University of Technology, Cairo, expected 2028
 
